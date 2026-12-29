@@ -1,0 +1,316 @@
+{
+ "title": "SongForm Development Spec",
+ "lead": "What SongForm is, who it's for, and how it works. No code knowledge needed.",
+ "nav": [
+  "Song Mapping",
+  "User Profile",
+  "User Library",
+  "What It Does",
+  "How It Works",
+  "Known Limits"
+ ],
+ "player": {
+  "title": "User Profile",
+  "line": "The kind of person SongForm is built for.",
+  "profile": [
+   "An adult who took up music about five years ago, mostly to learn enough theory to write original songs.",
+   "Theory is still the hard part. Keys, chords and scales don't stick through memorizing alone, and most teachers explain them only one way.",
+   "Apps that hear the chords and hand over the answer don't teach much. This user wants to work out a song personally, at their own pace, and understand why it goes the way it does."
+  ],
+  "facts": [
+   [
+    "User",
+    "User 001"
+   ],
+   [
+    "User Type",
+    "Adult Learner"
+   ],
+   [
+    "Has Studied",
+    "Classical guitar, electric guitar, bass guitar, piano, voice, cello"
+   ],
+   [
+    "Learned Through",
+    "Private lessons, self-study, Alfred method books, video lessons, online tabs, playing along with recordings"
+   ],
+   [
+    "Uses SongForm To",
+    "Sing, or play bass, along with the song"
+   ],
+   [
+    "Uses It On",
+    "iPad and Mac"
+   ],
+   [
+    "Goal",
+    "Understand songs well enough to write them"
+   ]
+  ]
+ },
+ "library": {
+  "title": "User Library",
+  "line": "The songs belonging to the selected user, and the work done on each so far.",
+  "totals": [
+   "Songs",
+   "Parts Marked",
+   "Bars With Chords",
+   "Takes"
+  ],
+  "columns": [
+   "Song",
+   "Key",
+   "Tempo",
+   "Parts",
+   "Bars With Chords",
+   "Takes"
+  ],
+  "snapshot": "Snapshot taken",
+  "select": "Select User"
+ },
+ "does": {
+  "title": "What It Does, and What It Won't",
+  "line": "SongForm makes listening easier. The figuring out stays with the person learning.",
+  "rule": "The user can be wrong. The app can't.",
+  "explain": "If the user marks the wrong chord, SongForm leaves it alone, because finding it is part of learning. If SongForm gets something wrong, that's a bug, and it gets fixed.",
+  "columns": [
+   "Area",
+   "What SongForm Does",
+   "Instead Of"
+  ],
+  "rows": [
+   [
+    "Chords",
+    "Gives you one box per bar to fill in",
+    "Detecting them for you"
+   ],
+   [
+    "Song Parts",
+    "Lets you mark each verse, chorus and solo",
+    "Dividing up the song for you"
+   ],
+   [
+    "Key",
+    "Shows the notes in the key you choose",
+    "Telling you what key it's in"
+   ],
+   [
+    "Mistakes",
+    "Leaves what you entered alone",
+    "Correcting you"
+   ],
+   [
+    "Instruments",
+    "Plays the bass or vocals alone, or takes them out",
+    "Making you pick one part out of a full mix"
+   ],
+   [
+    "Progress",
+    "Shows the work you've done",
+    "Scores, streaks and levels"
+   ],
+   [
+    "Songs",
+    "Uses music files you own",
+    "Streaming from a catalog"
+   ]
+  ]
+ },
+ "engines": {
+  "title": "How It Works",
+  "line": "What happens to a song after it's uploaded, and what does the work.",
+  "stepsTitle": "One Song, Start to Finish",
+  "steps": [
+   [
+    "Upload",
+    "User",
+    "Add an MP3 you own."
+   ],
+   [
+    "Separate",
+    "SongForm",
+    "The bass and vocals are split out, usually within minutes."
+   ],
+   [
+    "Set Tempo and Key",
+    "User",
+    "Tap along to find the speed, then choose a key."
+   ],
+   [
+    "Mark Up",
+    "User",
+    "Lay out the parts and how many bars each one has."
+   ],
+   [
+    "Find the Chords",
+    "User",
+    "Listen, then fill in a box for each bar."
+   ],
+   [
+    "Practice",
+    "User",
+    "Loop a part, slow it down, and sing or play along."
+   ]
+  ],
+  "cardsTitle": "What Does the Work",
+  "runsOn": "Runs On",
+  "cards": [
+   [
+    "The Separator",
+    "Splits a finished recording into its instruments, then makes versions you can practice with: Bass Only, Vocals Only, No Bass, No Vocals and No Synth. This is the only AI in SongForm, and it costs about a penny a song.",
+    "Demucs, an open-source AI model, hosted by Replicate"
+   ],
+   [
+    "The Playback",
+    "Plays the song, repeats a part without a gap, and slows it to 80, 60 or 40 percent. You can switch between versions without losing your place.",
+    "the sound tools built into the web browser"
+   ],
+   [
+    "The Timekeeper",
+    "Turns the tempo into bars, so every part lines up with the recording. At 117 beats per minute, for example, one bar lasts about two seconds.",
+    "the tempo you set, and arithmetic"
+   ],
+   [
+    "The Chord Voice",
+    "Plays back the chords you entered, so you can hear your answer apart from the recording. Tap a box to hear the major or minor chord. Play Part and Loop Part sound just the main note of each chord, four beats to a bar.",
+    "notes generated in the browser"
+   ],
+   [
+    "The Memory",
+    "Keeps every song, part, chord, lyric and take, along with the audio. They're the same on the iPad and the Mac.",
+    "a small database on a private server at Fly.io"
+   ]
+  ]
+ },
+ "limits": {
+  "title": "Known Limits",
+  "line": "What SongForm can't do yet.",
+  "items": [
+   [
+    "Four Beats Per Bar Only",
+    "Songs in other meters, such as a waltz, won't line up with the bars."
+   ],
+   [
+    "One Tempo Per Song",
+    "If a recording speeds up or slows down, the bars drift away from it."
+   ],
+   [
+    "Slower Also Means Lower",
+    "Slowing a song down lowers its pitch, so the notes no longer match the chords."
+   ],
+   [
+    "The Chord Voice Is Simple",
+    "Play Part and Loop Part sound only the main note, so a major chord and a minor chord sound the same in them."
+   ],
+   [
+    "Needs the Internet",
+    "Songs are stored on the server, not on the iPad."
+   ]
+  ]
+ },
+ "footer": [
+  "Built with Claude Code.",
+  "Last updated December 29, 2026."
+ ],
+ "mapping": {
+  "title": "Song Mapping",
+  "line": "Jim Schmidt's method, the other mapping tools in this space, and what is still missing.",
+  "methodTitle": "Jim Schmidt's Block Method",
+  "method": "Each part of a song gets its own row, with one block per bar, colored by the kind of part. The shape of the whole song can be seen at once, without reading music.",
+  "toolsTitle": "Other Mapping Tools",
+  "columns": [
+   "Tool",
+   "What It Offers",
+   "How the Song Gets Mapped"
+  ],
+  "tools": [
+   [
+    "Anytune",
+    "https://apps.apple.com/app/anytune/id415365180",
+    "Slows down without changing pitch, and marks and loops sections.",
+    "Marks placed by the user"
+   ],
+   [
+    "Capo",
+    "https://apps.apple.com/us/app/id887497388",
+    "Slows down, loops, isolates instruments and helps with chords.",
+    "Detected, then edited by the user"
+   ],
+   [
+    "Chordify",
+    "https://apps.apple.com/us/app/1073624757",
+    "Shows chords for songs from YouTube, SoundCloud or your own files. Looping and slowing are paid features.",
+    "Chords detected by the app"
+   ],
+   [
+    "iReal Pro",
+    "https://apps.apple.com/app/id298206806",
+    "Chord charts laid out bar by bar, with a play-along backing band.",
+    "Charts written by the user or shared by others"
+   ],
+   [
+    "Moises",
+    "https://moises.ai/products/moises-app",
+    "Separates instruments, detects chords and key, changes speed, and shows song sections.",
+    "Detected by the app"
+   ],
+   [
+    "Rocksmith+",
+    "https://www.ubisoft.com/en-gb/game/rocksmith/plus",
+    "Play-along lessons for guitar and bass. Riff Repeater drills a section at a chosen speed and difficulty.",
+    "Arrangements supplied with each song"
+   ],
+   [
+    "Song Master",
+    "https://www.kvraudio.com/product/song-master-by-aurally-sound",
+    "Finds song structure and chords, loops, slows down and separates instruments.",
+    "Detected by the app"
+   ],
+   [
+    "Songsterr",
+    "https://www.songsterr.com/plus",
+    "Plays tabs in time with the original audio, with looping, speed control and muting of tracks. Some of these are paid features.",
+    "Tab already written out"
+   ],
+   [
+    "Soundslice",
+    "https://www.soundslice.com/faq",
+    "Keeps notation and tab in step with a recording, with looping and slowing.",
+    "Written as notation or tab"
+   ],
+   [
+    "Ultimate Guitar",
+    "https://help.ultimate-guitar.com/en/articles/6741560-what-do-i-get-if-i-subscribe-to-pro",
+    "A large library of tabs and chords. Official and Pro tabs add backing tracks, looping and speed control.",
+    "Tab and chords already written out"
+   ]
+  ],
+  "checked": "Based on each tool's published descriptions, checked December 29, 2026. Features and pricing change.",
+  "needsTitle": "Unmet Needs",
+  "needsNote": "Gaps seen by comparing those descriptions. This is not user research, and the tools were not tested.",
+  "needs": [
+   [
+    "Working It Out First",
+    "Several tools show chords or structure straight away, so a learner who wants to find them has to ignore the answer on screen."
+   ],
+   [
+    "A Map the Learner Builds",
+    "iReal Pro lets a user write a chart bar by bar, but none of these descriptions pairs a map the learner builds with their own recording, colored by song part."
+   ],
+   [
+    "No Notation Required",
+    "There is room between reading notation or tab and simply being handed the chords."
+   ],
+   [
+    "Hearing Your Own Answer",
+    "iReal Pro plays back a written chart. The tools built around recordings do not emphasize playing back the chords a learner entered."
+   ],
+   [
+    "More Than One Reading",
+    "Keeping several versions of the same song map, to compare guesses, is rarely mentioned."
+   ]
+  ],
+  "aheadLabel": "Where Others Are Ahead",
+  "ahead": "Anytune and Soundslice slow a song down without lowering its pitch. SongForm does not do that yet."
+ }
+}

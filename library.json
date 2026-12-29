@@ -1,0 +1,334 @@
+{
+ "snapshot": "December 29, 2026",
+ "users": [
+  {
+   "name": "User 001",
+   "type": "Adult Learner",
+   "songs": [
+    {
+     "title": "Another Journey by Train",
+     "artist": "The Cure",
+     "key": "D Minor",
+     "tempo": 88,
+     "parts": [
+      {
+       "name": "Intro",
+       "type": "intro"
+      },
+      {
+       "name": "Interlude",
+       "type": "interlude"
+      },
+      {
+       "name": "Chorus 1",
+       "type": "chorus"
+      },
+      {
+       "name": "Interlude",
+       "type": "interlude"
+      },
+      {
+       "name": "Solo (B)",
+       "type": "solo"
+      },
+      {
+       "name": "Chorus 2",
+       "type": "chorus"
+      },
+      {
+       "name": "Solo (B) 2",
+       "type": "solo"
+      },
+      {
+       "name": "Chorus 3",
+       "type": "chorus"
+      }
+     ],
+     "barsWithChords": 0,
+     "takes": 1
+    },
+    {
+     "title": "Blue Moon Revisited",
+     "artist": "Cowboy Junkies",
+     "key": null,
+     "tempo": null,
+     "parts": [
+      {
+       "name": "Intro",
+       "type": "intro"
+      }
+     ],
+     "barsWithChords": 4,
+     "takes": 1
+    },
+    {
+     "title": "Ceremony",
+     "artist": "New Order",
+     "key": "C Major",
+     "tempo": 140,
+     "parts": [
+      {
+       "name": "Intro",
+       "type": "intro"
+      }
+     ],
+     "barsWithChords": 3,
+     "takes": 1
+    },
+    {
+     "title": "Every Breath You Take",
+     "artist": "The Police",
+     "key": "A Flat Major",
+     "tempo": 117,
+     "parts": [
+      {
+       "name": "Intro",
+       "type": "intro"
+      },
+      {
+       "name": "Verse 1",
+       "type": "verse"
+      },
+      {
+       "name": "Verse 2",
+       "type": "verse"
+      },
+      {
+       "name": "Verse 3",
+       "type": "verse"
+      },
+      {
+       "name": "Pre-Chorus",
+       "type": "prechorus"
+      }
+     ],
+     "barsWithChords": 4,
+     "takes": 1
+    },
+    {
+     "title": "Everything's Gone Green",
+     "artist": "New Order",
+     "key": null,
+     "tempo": null,
+     "parts": [],
+     "barsWithChords": 0,
+     "takes": 1
+    },
+    {
+     "title": "Iceblink Luck",
+     "artist": "Cocteau Twins",
+     "key": null,
+     "tempo": 104,
+     "parts": [
+      {
+       "name": "Intro",
+       "type": "intro"
+      },
+      {
+       "name": "Bridge",
+       "type": "bridge"
+      },
+      {
+       "name": "Verse 1",
+       "type": "verse"
+      },
+      {
+       "name": "Verse 2",
+       "type": "verse"
+      },
+      {
+       "name": "Chorus 1",
+       "type": "chorus"
+      },
+      {
+       "name": "Verse 3",
+       "type": "verse"
+      },
+      {
+       "name": "Verse 4",
+       "type": "verse"
+      },
+      {
+       "name": "Chorus 2",
+       "type": "chorus"
+      },
+      {
+       "name": "Interlude",
+       "type": "interlude"
+      }
+     ],
+     "barsWithChords": 0,
+     "takes": 2
+    },
+    {
+     "title": "Nite Glow",
+     "artist": "Blank & Jones",
+     "key": null,
+     "tempo": null,
+     "parts": [],
+     "barsWithChords": 0,
+     "takes": 1
+    },
+    {
+     "title": "Prime 5 8 6",
+     "artist": "New Order",
+     "key": null,
+     "tempo": null,
+     "parts": [
+      {
+       "name": "Intro",
+       "type": "intro"
+      },
+      {
+       "name": "Interlude",
+       "type": "interlude"
+      }
+     ],
+     "barsWithChords": 8,
+     "takes": 1
+    },
+    {
+     "title": "Slave to Love",
+     "artist": "Bryan Ferry",
+     "key": "D Major",
+     "tempo": 148,
+     "parts": [
+      {
+       "name": "Intro",
+       "type": "intro"
+      },
+      {
+       "name": "Interlude",
+       "type": "interlude"
+      },
+      {
+       "name": "Verse 1",
+       "type": "verse"
+      },
+      {
+       "name": "Chorus 1",
+       "type": "chorus"
+      },
+      {
+       "name": "Verse 2",
+       "type": "verse"
+      },
+      {
+       "name": "Chorus 2",
+       "type": "chorus"
+      }
+     ],
+     "barsWithChords": 12,
+     "takes": 1
+    },
+    {
+     "title": "Tea in the Sahara",
+     "artist": "The Police",
+     "key": "C Sharp Minor",
+     "tempo": 70,
+     "parts": [],
+     "barsWithChords": 0,
+     "takes": 1
+    },
+    {
+     "title": "Thieves Like Us",
+     "artist": "New Order",
+     "key": "C Major",
+     "tempo": 112.9,
+     "parts": [
+      {
+       "name": "Intro",
+       "type": "intro"
+      },
+      {
+       "name": "Solo",
+       "type": "solo"
+      },
+      {
+       "name": "Bridge",
+       "type": "bridge"
+      },
+      {
+       "name": "Interlude",
+       "type": "interlude"
+      },
+      {
+       "name": "Bridge",
+       "type": "bridge"
+      },
+      {
+       "name": "Solo",
+       "type": "solo"
+      },
+      {
+       "name": "Interlude",
+       "type": "interlude"
+      },
+      {
+       "name": "Verse 1",
+       "type": "verse"
+      },
+      {
+       "name": "Verse 2",
+       "type": "verse"
+      },
+      {
+       "name": "Pre-Chorus",
+       "type": "prechorus"
+      },
+      {
+       "name": "Chorus 1",
+       "type": "chorus"
+      },
+      {
+       "name": "Solo",
+       "type": "solo"
+      },
+      {
+       "name": "Verse 3",
+       "type": "verse"
+      },
+      {
+       "name": "Chorus 2",
+       "type": "chorus"
+      },
+      {
+       "name": "Solo",
+       "type": "solo"
+      }
+     ],
+     "barsWithChords": 16,
+     "takes": 1
+    },
+    {
+     "title": "Transmission",
+     "artist": "Joy Division",
+     "key": "G Major",
+     "tempo": 157,
+     "parts": [
+      {
+       "name": "Intro",
+       "type": "intro"
+      }
+     ],
+     "barsWithChords": 4,
+     "takes": 1
+    },
+    {
+     "title": "With or Without You",
+     "artist": "U2",
+     "key": "D Major",
+     "tempo": 110,
+     "parts": [
+      {
+       "name": "Intro",
+       "type": "intro"
+      }
+     ],
+     "barsWithChords": 4,
+     "takes": 1
+    }
+   ]
+  }
+ ]
+}
